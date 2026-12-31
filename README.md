@@ -19,3 +19,6 @@ En forfatters mål er å bli lest, og jeg har derfor valgt å gjøre boken fritt
 - [MUS1053V Motion Capture](https://www.uio.no/studier/emner/hf/imv/MUS1053V/index.html): det samme kurset som nettbasert emne ved Universitetet i Oslo, med 2,5 studiepoeng.
 - [MCT4053 Motion Capture](https://www.uio.no/studier/emner/hf/imv/MCT4053/): et emne på masternivå ved Universitetet i Oslo, med praktisk arbeid i bevegelseslaboratoriet.
 
+## Licence
+
+Creative Commons Attribution 4.0 International (CC BY 4.0); see `LICENSE`.
